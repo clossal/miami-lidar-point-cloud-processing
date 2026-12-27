@@ -1,6 +1,6 @@
 # Miami LiDAR Point Cloud Processing
 
-A roofline is easy to spot in a point cloud. Its elevation alone won’t tell you the height of the building. I used a subset of the 2021 Miami-Dade airborne survey to look at what the laser returns and their stored labels could establish.
+A roofline is easy to spot in a point cloud. Its elevation alone won’t tell you the height of the building. I used the E000 subset of the 2021 Miami-Dade airborne survey to look at what the laser returns and their stored labels could establish.
 
 ![Upwork portfolio cover showing the Miami E000 point cloud](00_thumbnail.png)
 
