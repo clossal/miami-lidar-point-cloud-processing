@@ -1,4 +1,4 @@
-# Miami E000 LiDAR
+# Miami LiDAR Point Cloud Processing
 
 A roofline is easy to spot in a point cloud. Its elevation alone won’t tell you the height of the building. I used a subset of the 2021 Miami-Dade airborne survey to look at what the laser returns and their stored labels could establish.
 
@@ -6,7 +6,13 @@ A roofline is easy to spot in a point cloud. Its elevation alone won’t tell yo
 
 ## Explore the returns
 
-Compare the [elevation view](pointcloud_elevation.png) with the [classification view](pointcloud_classification.png). Both render every point in the selected subset at equal scale on all three axes. The elevation colors span −0.11 to 30.74 m relative to NAVD88. The second view uses source LAS labels. Those classifications have not been independently ground-truthed.
+Start with the rooftops in the elevation view. All three axes use the same scale. The colors span −0.11 to 30.74 m relative to NAVD88.
+
+![Oblique point cloud of Miami-Dade buildings and vegetation colored by elevation](pointcloud_elevation.png)
+
+Now find the same roofs in the classification view. The points haven’t moved; their colors come from the survey’s LAS labels. Both views use every point in the selected subset. I haven’t independently ground-truthed the classes.
+
+![The same laser returns colored by source class, with a legend for buildings, ground and vegetation](pointcloud_classification.png)
 
 ## What was checked
 
